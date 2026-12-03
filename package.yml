@@ -1,5 +1,5 @@
 package: community.lazycat.app.litepan
-version: 0.5.7-beta
+version: 0.5.8-beta
 name: LitePan
 description: "Multi-cloud drive aggregation mount: WebDAV, STRM, media organize"
 min_os_version: 1.6.1

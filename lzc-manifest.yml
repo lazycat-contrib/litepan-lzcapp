@@ -17,8 +17,8 @@ application:
       service: litepan
 services:
   litepan:
-    # upstream: docker.io/ponphil/litepan:v0.5.7-beta
-    image: docker.1ms.run/ponphil/litepan:v0.5.7-beta
+    # upstream: docker.io/ponphil/litepan:v0.5.8-beta
+    image: docker.1ms.run/ponphil/litepan:v0.5.8-beta
     environment:
       - TZ=Asia/Shanghai
     binds:
